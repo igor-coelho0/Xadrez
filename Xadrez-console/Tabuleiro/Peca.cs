@@ -16,5 +16,10 @@ namespace tabuleiro
             this.tab = tab;
             this.qteteMovimentos = 0;
         }
+
+        public void incrementaQteMovimentod()
+        {
+            qteteMovimentos++;
+        }
     }
 }
