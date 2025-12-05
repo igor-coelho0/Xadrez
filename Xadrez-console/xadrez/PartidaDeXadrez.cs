@@ -22,7 +22,7 @@ namespace xadrez
         public void executaMovimento(Posicao origem, Posicao destino)
         {
             Peca p = tab.retirarPeca(origem);
-            p.incrementaQteMovimentod();
+            p.incrementaQteMovimentos();
             Peca pecaCapiturada = tab.retirarPeca(destino);
             tab.colocarPeca(p, destino);
         }

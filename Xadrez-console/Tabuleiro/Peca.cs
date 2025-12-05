@@ -2,12 +2,12 @@
 
 namespace tabuleiro
 {
-     class Peca
+    abstract class Peca
     {
         public Posicao posicao { get; set; }
         public Cor cor { get; protected set; }
-        public int qteteMovimentos { get;protected set; }
-        public Tabuleiro tab {  get;protected set; }
+        public int qteteMovimentos { get; protected set; }
+        public Tabuleiro tab { get; protected set; }
 
         public Peca(Tabuleiro tab, Cor cor)
         {
@@ -17,9 +17,11 @@ namespace tabuleiro
             this.qteteMovimentos = 0;
         }
 
-        public void incrementaQteMovimentod()
+        public void incrementaQteMovimentos()
         {
             qteteMovimentos++;
         }
+
+        public abstract bool[,] movimentosPossiveis();
     }
 }
