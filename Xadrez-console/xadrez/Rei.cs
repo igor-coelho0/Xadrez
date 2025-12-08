@@ -24,48 +24,48 @@ namespace xadrez
 
             // acima
             pos.definirValores(posicao.linha - 1, posicao.coluna);
-            if (tab.posicaoValadia(pos) && podeMove(pos)) { 
+            if (tab.posicaoValida(pos) && podeMove(pos)) { 
                 mat[pos.linha, pos.coluna] = true;
             }
             // ne
             pos.definirValores(posicao.linha - 1, posicao.coluna + 1);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
             // direita
             pos.definirValores(posicao.linha , posicao.coluna + 1);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
             // se
             pos.definirValores(posicao.linha + 1, posicao.coluna + 1);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
             // baixo
             pos.definirValores(posicao.linha + 1, posicao.coluna);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
             // so
             pos.definirValores(posicao.linha + 1, posicao.coluna - 1);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
             // esquerda
             pos.definirValores(posicao.linha, posicao.coluna - 1);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
             // no
             pos.definirValores(posicao.linha - 1, posicao.coluna - 1);
-            if (tab.posicaoValadia(pos) && podeMove(pos))
+            if (tab.posicaoValida(pos) && podeMove(pos))
             {
                 mat[pos.linha, pos.coluna] = true;
             }
