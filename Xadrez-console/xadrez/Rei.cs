@@ -93,7 +93,7 @@ namespace xadrez
                         }
                     }
                 }
-                // #jogadaespecial roque G
+                // #jogadaespecial roque grande
                 Posicao posT2 = new Posicao(posicao.linha, posicao.coluna - 4);
                 if (testeTorreParaRoque(posT2))
                 {
@@ -102,7 +102,7 @@ namespace xadrez
                     Posicao p3 = new Posicao(posicao.linha, posicao.coluna - 3);
                     if (tab.peca(p1) == null && tab.peca(p2) == null && tab.peca(p3) == null)
                     {
-                        mat[posicao.linha, pos.coluna + 2] = true;
+                        mat[posicao.linha, posicao.coluna - 2] = true;
                     }
                 }
             }
